@@ -1,0 +1,10 @@
+Ref link :-https://www.zee5.com/
+
+Font Family : Roboto
+
+Primary BG color : #191922
+
+Primary Text Color : #fff
+
+Icons : Font-awsome
+

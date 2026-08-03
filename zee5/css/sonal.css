@@ -1,0 +1,213 @@
+*{
+    margin: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: #191922;
+    font-family: 'Roboto';
+    color: white;
+}
+
+img{
+    width: 100%;
+
+}
+ul, ol{
+    padding: 0;
+    list-style: none;
+}
+
+a{
+    display: inline-block;
+    text-decoration: none;
+}
+.float1{
+    float: left;
+}
+
+.float2{
+    float: right;
+}
+
+.container{
+    width: 100%;
+    padding: 0px 16px;
+    margin: 0 auto;
+}
+.row{
+    display: flex;
+    width: 100%;
+    /* margin: 0 -16px; */
+    flex-wrap: wrap;
+}
+
+.grow-1{
+    flex-grow: 1;
+}
+
+.btn{
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: white;
+}
+
+.btn-fill{
+      padding: 10px 20px;
+    background-color: white;
+    border: 2px solid white;
+    border-radius: 10px;
+    color: black;
+}
+.d-flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.align-item-center{
+    align-items: center;
+}
+
+.left{
+    width: 55%;
+    /* height: 90px;
+    background-color: red; */
+
+}
+.justi{
+    justify-content: space-between;
+}
+.right{
+    width: 45%;
+    /* height: 90px; */
+    /* background-color: palegoldenrod; */
+}
+
+.logo{
+    width: 15%;
+    /* height: 100%;
+    background-color: blueviolet; */
+}
+
+.logo img{
+    width: 70%;
+}
+
+.menu{
+    width: 85%;
+    /* height: 100%;
+    background-color: palevioletred; */
+}
+
+.menus{
+    /* padding: 8px; */
+    /* background-color: pink; */
+    margin-right: 5px;
+}
+
+.menus .menus-item{
+    padding: 8px;
+    color: rgba(255, 255, 255, 0.889);
+    transition: all 0.5sec;
+}
+
+.menus .icon{
+    color: white;
+    font-size: 20px;
+    display: inline-block;
+    padding: 8px;
+}
+
+.menus:hover .menus-item{
+    color: white;
+    text-decoration: underline;
+}
+
+.search{
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 8px;
+    width: 300px;
+}
+
+.search .icon{
+    font-size: 18px;
+    color: white;
+    margin-right: 5px;
+}
+
+.search input{
+    background-color: transparent;
+    border: none;
+}
+
+.search input::placeholder{
+    font-size: 18px;
+    color: white;
+}
+
+.help .icon{
+    font-size: 25px;
+    display: inline-block;
+    padding: 8px;
+    color: white;
+}
+
+.language .lang-button{
+    background-color: gray;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius:50%;
+    text-align: center;
+    line-height: 40px;
+    font-size: 23px;
+}
+
+
+
+.ic-menu .icon{
+    display: inline-block;
+    background-color: rgba(97, 94, 94, 0.721);
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius:50%;
+    text-align: center;
+    line-height: 40px;
+    font-size: 23px;
+}
+
+.login-btn:hover{
+    background-color: white;
+    color: black;
+}
+
+.login-btn .plan-btn{
+    transition: all 0.5s;
+}
+
+.plan-btn:hover{
+    background-color: gray;
+    border-color: gray;
+    color: white;
+}
+button{
+    cursor: pointer;
+}
+.Dropdown{
+    position: relative;
+}
+
+.Dropdown-menu{
+    position: absolute;
+    width: 220px;
+    background-color: aqua;
+    top: 100%;
+    left: -15px;
+    padding: 10px;
+    border-radius: 5px;
+}
